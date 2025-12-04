@@ -1,0 +1,20 @@
+#include <stdio.h>
+enum Status {
+    SUCCESS,
+    FAILURE,
+    TIMEOUT
+};
+int main() {
+    enum Status result;
+    result = SUCCESS;
+    if (result == SUCCESS) {
+        printf("Operation completed successfully.\n");
+    }
+    else if (result == FAILURE) {
+        printf("Operation failed.\n");
+    }
+    else if (result == TIMEOUT) {
+        printf("Operation timed out.\n");
+    }
+    return 0;
+}
